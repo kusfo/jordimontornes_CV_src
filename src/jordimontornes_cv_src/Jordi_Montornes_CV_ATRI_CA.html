@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="ca">
+<head>
+<meta charset="utf-8"/>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Arial, Helvetica, sans-serif; color:#1f2933; background:#fff; }
+.page { width:210mm; height:297mm; position:relative; overflow:hidden; page-break-after:always; background:white; }
+.page:last-child { page-break-after:auto; }
+.header { background:#17324d; color:#fff; padding:14mm 15mm 10mm 15mm; }
+.name { font-size:26pt; font-weight:700; letter-spacing:.2px; margin:0; }
+.role { font-size:12pt; margin-top:2mm; color:#dbe7ef; font-weight:600; }
+.contact { font-size:8.5pt; margin-top:4mm; color:#edf4f8; }
+.content { padding:9mm 15mm 10mm 15mm; }
+.section { margin-bottom:5.2mm; }
+.section-title { font-size:10.5pt; text-transform:uppercase; letter-spacing:1.1px; color:#17324d; font-weight:700; border-bottom:1.4px solid #8fb7c9; padding-bottom:1.4mm; margin-bottom:3.2mm; }
+.summary { font-size:9.15pt; line-height:1.38; color:#334e5f; }
+.summary p { margin:0 0 2.1mm 0; }
+.expertise-grid { display:grid; grid-template-columns:1fr 1fr; gap:2.4mm 4mm; }
+.expertise { background:#f4f8fa; border-left:3px solid #5f9fb8; padding:2.2mm 2.6mm; min-height:17mm; }
+.expertise b { display:block; font-size:8.6pt; color:#17324d; margin-bottom:.8mm; }
+.expertise span { font-size:7.7pt; line-height:1.25; color:#405664; }
+.job { margin-bottom:4mm; }
+.job-head { display:flex; justify-content:space-between; align-items:baseline; gap:4mm; }
+.job-title { font-size:10pt; font-weight:700; color:#17324d; }
+.job-date { font-size:8.2pt; color:#60717c; white-space:nowrap; }
+.company { font-size:8.7pt; font-weight:600; color:#5f9fb8; margin-top:.5mm; }
+.job-intro { font-size:8.35pt; line-height:1.33; margin:1.7mm 0 1.6mm 0; color:#40515d; }
+ul { margin:1.1mm 0 0 4mm; padding-left:3.4mm; }
+li { font-size:8pt; line-height:1.28; margin:0 0 1.05mm 0; }
+.compact-job { margin-bottom:3mm; }
+.compact-job .job-title { font-size:9.1pt; }
+.compact-job .company { font-size:8.2pt; }
+.compact-job p { font-size:7.9pt; line-height:1.28; margin:1mm 0 0 0; }
+.skill-line { font-size:8.1pt; line-height:1.35; margin-bottom:1.5mm; }
+.skill-line b { color:#17324d; }
+.project { margin-bottom:2.2mm; font-size:7.9pt; line-height:1.3; }
+.project b { color:#17324d; }
+.education { font-size:8pt; line-height:1.3; margin-bottom:2.2mm; }
+.education b { color:#17324d; }
+.two-col { display:grid; grid-template-columns:1.1fr .9fr; gap:8mm; }
+.tagline { position:absolute; bottom:7mm; right:15mm; font-size:7pt; color:#8a99a5; }
+.small-note { font-size:7.5pt; color:#62717a; }
+
+.page:nth-of-type(2) .section { margin-bottom: 3.8mm; }
+.page:nth-of-type(2) .job { margin-bottom: 2mm; }
+.page:nth-of-type(2) .compact-job { margin-bottom: 2.3mm; }
+.page:nth-of-type(2) li { margin-bottom: .65mm; }
+</style>
+<title>Jordi Montornés Solé – Candidatura ATC176-26</title></head>
+<body>
+<div class="page">
+<div class="header">
+<h1 class="name">Jordi Montornés Solé</h1>
+<div class="role">Enginyeria informàtica · Arquitectura de programari · Processament de dades</div>
+<div class="contact">Barcelona  ·  jordi.montornes@gmail.com  ·  +34 626 360 276</div>
+</div>
+<div class="content">
+<div class="section">
+<div class="section-title">Perfil professional</div>
+<div class="summary">
+<p>Enginyer informàtic amb més de 20 anys d’experiència en desenvolupament de programari i gairebé 6 anys liderant equips d’enginyeria en l’àmbit dels pagaments a Ocado Technology.</p>
+<p>Experiència en arquitectura de sistemes escalables, anàlisi de necessitats, integració de serveis, planificació tècnica i millora de processos mitjançant indicadors. Lideratge d’equips multidisciplinaris i projectes de desacoblament de sistemes.</p>
+<p>Docent de laboratori al màster de Data Science &amp; Engineering de UPC School des del 2017, especialitzat en processament distribuït de dades amb Apache Spark. Experiència en desenvolupament backend, web i mòbil i adopció d’IA en el desenvolupament de programari.</p>
+</div>
+</div>
+<div class="section">
+<div class="section-title">Competències clau</div>
+<div class="expertise-grid">
+<div class="expertise"><b>Arquitectura i desenvolupament</b><span>Arquitectura de programari · APIs REST · ADR i RFC · Viabilitat tècnica · Sistemes backend i mòbils · Integració de serveis</span></div>
+<div class="expertise"><b>Processament de dades</b><span>Apache Spark · Spark SQL · MapReduce · DataFrames · Processament en flux · Grafs · Parquet · Arrow · Python</span></div>
+<div class="expertise"><b>Gestió de projectes i millora de processos</b><span>Planificació tècnica i de capacitat · Monte Carlo · Mètriques DORA i de flux · Temps de lliurament · Adopció d’IA</span></div>
+<div class="expertise"><b>Lideratge tècnic i transferència de coneixement</b><span>Equips multidisciplinaris i distribuïts · Mentoria · Desenvolupament professional · Docència · Desenvolupament guiat per especificacions</span></div>
+</div>
+</div>
+<div class="section">
+<div class="section-title">Experiència professional</div>
+<div class="job">
+<div class="job-head"><div class="job-title">Responsable d’enginyeria (Engineering Manager) — Pagaments</div><div class="job-date">2020–2026</div></div>
+<div class="company">Ocado Technology</div>
+<div class="job-intro">Lideratge d’equips d’enginyeria del domini de pagaments, en col·laboració amb responsables de producte i altres equips, per evolucionar la plataforma en diversos mercats internacionals.</div>
+<ul>
+<li>Lideratge d’una iniciativa entre diferents ubicacions per desacoblar els pagaments del cicle de vida de les comandes, millorant els límits dels sistemes i l’assignació de responsabilitats.</li>
+<li>Redacció de documents de decisions arquitectòniques (ADR) i propostes tècniques (RFC) per facilitar l’escalabilitat de les integracions.</li>
+<li>Col·laboració amb responsables de producte en la definició del full de ruta, l’anàlisi de viabilitat tècnica i les funcionalitats de pagament.</li>
+<li>Lideratge del lliurament de més de 10 integracions amb proveïdors de serveis de pagament (PSP) en diversos mercats.</li>
+<li>Anàlisi de documentació tècnica, restriccions de proveïdors i interaccions entre els fluxos 3DS i l’autorització de pagaments.</li>
+<li>Participació en decisions sobre integracions directes o orquestradors, moneders digitals propis o de proveïdors i mètodes de pagament alternatius.</li>
+<li>Punt de referència per a altres equips en funcionalitats de pagament i comportament dels proveïdors.</li>
+<li>Introducció de previsions Monte Carlo i mètriques DORA i de flux per millorar la predictibilitat dels lliuraments.</li>
+<li>Introducció de canvis en els fluxos de treball i límits flexibles de treball en curs (WIP) per augmentar el ritme de lliurament i reduir els terminis.</li>
+<li>Lideratge d’un equip multidisciplinari de backend, web, Android i iOS, responsable dels mètodes de pagament i moneders digitals.</li>
+<li>Creació des de zero d’un equip backend de 6–7 enginyers, responsable de l’orquestració de pagaments.</li>
+<li>Mentoria i suport al desenvolupament professional, promocions i incorporació de becaris; més de 30 entrevistes de selecció.</li>
+<li>Suport a l’adopció d’IA en l’equip: revisions automàtiques, generació de documentació i desenvolupament guiat per especificacions.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="tagline">Jordi Montornés Solé · CV</div>
+</div>
+<div class="page">
+<div class="header" style="padding-top:9mm;padding-bottom:7mm;">
+<h1 class="name" style="font-size:20pt;">Jordi Montornés Solé</h1>
+<div class="role" style="font-size:10pt;">Enginyeria informàtica · Arquitectura de programari · Processament de dades</div>
+</div>
+<div class="content" style="padding-top:7mm;">
+<div class="section">
+<div class="section-title">Experiència docent</div>
+<div class="job">
+<div class="job-head"><div class="job-title">Docent de laboratori — Processament distribuït de dades (Apache Spark)</div><div class="job-date">2017–actualitat</div></div>
+<div class="company">UPC School · Màster en Data Science &amp; Engineering</div>
+<div class="job-intro">Coautoria dels exercicis de laboratori i impartició de sessions pràctiques de computació distribuïda, processament massiu i analítica de dades.</div>
+<ul>
+<li>Computació distribuïda i processament paral·lel amb MapReduce.</li>
+<li>Apache Spark i Spark SQL: RDD i DataFrames.</li>
+<li>Eines i formats de dades: Apache Parquet, Apache Arrow, Pandas, DuckDB i Polars.</li>
+<li>Processament de fluxos de dades amb Spark Streaming.</li>
+<li>Processament distribuït de grafs i model de computació Pregel.</li>
+</ul>
+</div>
+</div>
+<div class="section">
+<div class="section-title">Experiència professional anterior</div>
+<div class="compact-job">
+<div class="job-head"><div class="job-title">Desenvolupador Android — Aplicació de comerç electrònic</div><div class="job-date">2016–2020</div></div>
+<div class="company">Ocado Technology</div>
+<p>Desenvolupament de l’aplicació Android de comerç electrònic d’Ocado i variants de marca blanca per a distribuïdors de diversos mercats, principalment amb Java i Kotlin.</p>
+</div>
+<div class="compact-job">
+<div class="job-head"><div class="job-title">Desenvolupador Android — Aplicació de l’aerolínia</div><div class="job-date">2012–2016</div></div>
+<div class="company">Vueling Airlines / Aktios</div>
+<p>Desenvolupament de l’aplicació Android de Vueling, des d’una prova de concepte fins a una aplicació de viatges madura en producció.</p>
+</div>
+<div class="compact-job">
+<div class="job-head"><div class="job-title">Desenvolupador backend i web</div><div class="job-date">2009–2012</div></div>
+<div class="company">Vueling Airlines / Aktios</div>
+<p>Desenvolupament de la plataforma de venda web de Vueling: migració de PHP a .NET, motor de promocions i pàgina inicial personalitzada.</p>
+</div>
+<div class="compact-job">
+<div class="job-head"><div class="job-title">Desenvolupador Python — Eines internes</div><div class="job-date">2006–2008</div></div>
+<div class="company">HP / Capgemini</div>
+<p>Desenvolupament d’eines internes de compilació i enginyeria amb Python, Perl i TCL.</p>
+</div>
+<div class="compact-job">
+<div class="job-head"><div class="job-title">Desenvolupador COBOL — Programari bancari</div><div class="job-date">2004–2006</div></div>
+<div class="company">ITC</div>
+<p>Desenvolupament de programari bancari relacionat amb productes d’inversió per a Caixa Catalunya.</p>
+</div>
+</div>
+<div class="two-col">
+<div>
+<div class="section">
+<div class="section-title">Coneixements tècnics</div>
+<div class="skill-line"><b>Llenguatges:</b> Python · Kotlin · Java · C</div>
+<div class="skill-line"><b>Altres:</b> Go · Perl · COBOL</div>
+<div class="skill-line"><b>Enginyeria:</b> Backend · Android · APIs REST · CI/CD · Git · Jira · Arquitectura de programari · ADR · RFC</div>
+<div class="skill-line"><b>Pràctica actual:</b> Python · Flask · Kotlin · Java</div>
+</div>
+<div class="section">
+<div class="section-title">Projectes personals seleccionats</div>
+<div class="project"><b>OfflineMoreOften.com — 2025</b><br/>Desenvolupament backend amb Python/Flask en un projecte de plataforma social de quatre persones.</div>
+<div class="project"><b>Alter Ego — 2024</b><br/>Videojoc per a Sega Master System desenvolupat en C amb eines en Python.</div>
+<div class="project"><b>Robot Warehouse — 2021</b><br/>Videojoc Android/iOS amb Java/libGDX; desenvolupament d’eines i lògica principal de les entitats.</div>
+<div class="project"><b>Gotris — 2020</b><br/>Videojoc per a Sega Master System desenvolupat en C amb eines en Python.</div>
+</div>
+</div>
+<div>
+<div class="section">
+<div class="section-title">Formació acadèmica</div>
+<div class="education"><b>Enginyeria Superior en Informàtica</b><br/>Universitat Politècnica de Catalunya, Barcelona<br/><span class="small-note">2001–2004</span><br/><i>Sistema de recuperació d’informació amb retroacció de rellevància</i></div>
+<div class="education"><b>Enginyeria Tècnica en Informàtica</b><br/>Universitat de Lleida<br/><span class="small-note">1997–2001</span><br/><i>Entorn basat en vídeo per a un corpus d’aprenentatge virtual</i></div>
+</div>
+<div class="section">
+<div class="section-title">Idiomes</div>
+<div class="skill-line">Català — Nadiu</div>
+<div class="skill-line">Castellà — Nadiu</div>
+<div class="skill-line">Anglès — Competència professional</div>
+<div class="skill-line">Esperanto — Bàsic</div>
+</div>
+<div class="section">
+<div class="section-title">Interessos</div>
+<div class="skill-line">Desenvolupament de programari · Videojocs retro · Cinema</div>
+</div>
+</div>
+</div>
+</div>
+<div class="tagline">Jordi Montornés Solé · CV</div>
+</div>
+</body>
+</html>
